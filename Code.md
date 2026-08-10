@@ -1,0 +1,10 @@
+# Code
+## print
+Use `print hi` to print hi
+Use `print text`(replace text with your text) to print your text
+## setvar
+Use setvar to set a variable in variables.json
+Example code: `setvar hello_text Hello World`
+## getvar
+Use this together an variable in variables.json
+Example code: `print getvar hello_text`
