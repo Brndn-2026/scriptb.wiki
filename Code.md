@@ -25,5 +25,5 @@ Gives you help of the commands
 Gets the current time
 ## date 
 Gets the current date 
-##datetime
+## datetime
 Gets the current date and time
