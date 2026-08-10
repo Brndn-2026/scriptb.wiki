@@ -15,7 +15,6 @@ date
 datetime
 clear
 comment
-# this is a comment
 addoffpackage pip
 addlocalpackage jsonhandle.py
 import jsonhandle
