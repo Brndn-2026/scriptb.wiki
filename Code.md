@@ -16,3 +16,6 @@ Example code:`delvar hello_text`
 ## wait
 Waits for a specified time
 (Same as sleep(i think))
+## repeat
+Repeats a number of times
+Example code:`repeat 5 print hello world`
