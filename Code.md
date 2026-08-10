@@ -19,3 +19,11 @@ Waits for a specified time
 ## repeat
 Repeats a number of times
 Example code:`repeat 5 print hello world`
+## help
+Gives you help of the commands
+## time
+Gets the current time
+## date 
+Gets the current date 
+##datetime
+Gets the current date and time
